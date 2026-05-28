@@ -38,6 +38,7 @@ cmake_install.cmake
 # Non-project documents
 /docs/
 /YOLO26_Win11_Cpp_TensorRT_Runtime_实施方案.md
+/AGENTS.md
 
 # Python caches
 __pycache__/
