@@ -1,0 +1,52 @@
+# Build outputs
+/build/
+/cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# Visual Studio / MSVC generated files
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.tlog
+*.lastbuildstate
+*.recipe
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.lib
+*.exp
+*.exe
+*.dll
+
+# Model and TensorRT artifacts
+/models/*.pt
+/models/*.onnx
+/models/*.engine
+*.engine
+*.plan
+
+# Inference outputs
+/runs/
+/outputs/
+/results/
+
+# Non-project documents
+/docs/
+/YOLO26_Win11_Cpp_TensorRT_Runtime_实施方案.md
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Local editor settings
+.vscode/
+.idea/
+
+# Windows metadata
+Thumbs.db
+Desktop.ini
